@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>COMMON hair design｜大分市のオーガニックカラー・白髪染め専門サロン</title>
+<meta name="description" content="大分市のオーガニックカラー・白髪染め専門サロン。イタリア発ヴィラロドラ使用。頭皮にやさしく、ツヤのある仕上がり。敏感肌・妊娠中の方も安心。COMMON hair design。" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500&family=Cormorant+Garamond:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#3f3b34;        /* soft warm charcoal (headings) */
+    --body:#6d675d;       /* body text, soft */
+    --gray:#9d968b;       /* muted labels */
+    --line:#e7e2d9;       /* hairlines */
+    --bg:#faf8f3;         /* warm off-white */
+    --bg-2:#f1ece2;       /* greige panel */
+    --accent:#a5825b;     /* restrained warm brown (only accent) */
+    --accent-soft:#ece3d6;
+    --maxw:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"Zen Kaku Gothic New",sans-serif;font-weight:400;
+    color:var(--body);background:var(--bg);
+    line-height:2.05;letter-spacing:.03em;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;font-size:15.5px;
+  }
+  .min{font-family:"Shippori Mincho",serif;}
+  .lat{font-family:"Cormorant Garamond",serif;}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  .wrap{width:min(var(--maxw),88vw);margin-inline:auto;}
+  .sec{padding:140px 0;position:relative;}
+  @media(max-width:720px){.sec{padding:88px 0;}body{font-size:15px;}}
+
+  /* eyebrow */
+  .ey{display:block;font-family:"Cormorant Garamond",serif;font-size:.95rem;font-weight:500;
+    letter-spacing:.42em;text-transform:uppercase;color:var(--gray);margin-bottom:1.5em;}
+  .ey.mid{text-align:center;}
+
+  .h-sec{font-family:"Shippori Mincho",serif;font-weight:600;color:var(--ink);
+    font-size:clamp(1.55rem,4vw,2.25rem);line-height:1.8;letter-spacing:.06em;margin-bottom:1.6em;}
+  .h-sec.mid{text-align:center;}
+  .lead{color:var(--body);}
+
+  /* buttons — understated */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;
+    font-weight:500;font-size:.9rem;letter-spacing:.14em;padding:1.15em 2.6em;
+    transition:.35s ease;border-radius:1px;}
+  .btn.fill{background:var(--ink);color:#fbf9f4;}
+  .btn.fill:hover{background:var(--accent);}
+  .btn.line{border:1px solid var(--ink);color:var(--ink);background:transparent;}
+  .btn.line:hover{background:var(--ink);color:#fbf9f4;}
+  .btn.ghost{border:1px solid rgba(255,255,255,.55);color:#fbf9f4;background:transparent;}
+  .btn.ghost:hover{background:#fbf9f4;color:var(--ink);border-color:#fbf9f4;}
+
+  /* header */
+  header{position:sticky;top:0;z-index:50;background:rgba(250,248,243,.9);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+  .bar{display:flex;align-items:center;justify-content:space-between;padding:22px 0;gap:16px;}
+  .logo{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:1.5rem;letter-spacing:.22em;color:var(--ink);}
+  .hbtns{display:flex;align-items:center;gap:22px;}
+  .hbtns .tel{font-family:"Cormorant Garamond",serif;font-size:1.2rem;letter-spacing:.08em;color:var(--ink);}
+  .bar .btn{padding:.85em 1.7em;font-size:.78rem;}
+  @media(max-width:760px){.hbtns .tel{display:none;}.logo{font-size:1.25rem;}}
+
+  /* hero */
+  .hero{padding:0;}
+  .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;min-height:82vh;}
+  .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:70px min(6vw,80px);background:var(--bg);}
+  .hero-copy h1{font-family:"Shippori Mincho",serif;font-weight:600;color:var(--ink);
+    font-size:clamp(1.9rem,3.4vw,2.9rem);line-height:2;letter-spacing:.08em;}
+  .hero-copy h1 .num{color:var(--accent);}
+  .hero-copy .lead{margin:34px 0 0;font-weight:400;font-size:1rem;line-height:2.2;}
+  .hero-copy .checks{display:flex;flex-wrap:wrap;gap:10px 22px;margin:34px 0 40px;}
+  .chk{font-size:.86rem;color:var(--body);letter-spacing:.08em;}
+  .chk::before{content:"—";color:var(--accent);margin-right:.6em;}
+  .hero-copy .cta{display:flex;flex-wrap:wrap;gap:16px;align-items:center;}
+  .hero-copy .telnum{margin-top:26px;font-family:"Cormorant Garamond",serif;font-size:1.5rem;letter-spacing:.1em;color:var(--ink);}
+  .hero-copy .telnum small{display:block;font-family:"Zen Kaku Gothic New";font-size:.72rem;letter-spacing:.1em;color:var(--gray);margin-top:.2em;}
+  .hero-img{background:#e9e3d8 center/cover no-repeat;}
+  .hero-img img{width:100%;height:100%;object-fit:cover;}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;min-height:0;}.hero-img{height:60vh;order:-1;}.hero-copy{padding:64px 7vw;}}
+
+  /* gallery */
+  .gallery{padding:0 0 130px;}
+  .gallery .ey{padding-top:130px;text-align:center;}
+  .scroller{display:flex;gap:20px;overflow-x:auto;padding:0 6vw 20px;scroll-snap-type:x mandatory;}
+  .scroller::-webkit-scrollbar{height:4px;}
+  .scroller::-webkit-scrollbar-thumb{background:var(--line);border-radius:99px;}
+  .scroller figure{flex:0 0 auto;width:250px;scroll-snap-align:center;}
+  .scroller img{width:250px;height:340px;object-fit:cover;}
+  .scroller figcaption{font-family:"Cormorant Garamond",serif;font-size:.95rem;letter-spacing:.12em;color:var(--gray);margin-top:12px;text-align:center;}
+  @media(max-width:720px){.gallery{padding-bottom:88px;}.gallery .ey{padding-top:88px;}}
+
+  /* concerns */
+  .concerns{background:var(--bg-2);}
+  .worry-list{max-width:760px;margin:0 auto 60px;}
+  .worry{display:flex;gap:22px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line);}
+  .worry .n{font-family:"Cormorant Garamond",serif;font-size:1.1rem;color:var(--accent);letter-spacing:.1em;min-width:2.2em;}
+  .worry div{font-family:"Shippori Mincho",serif;color:var(--ink);font-size:1.05rem;letter-spacing:.04em;}
+  .callout{max-width:760px;margin:0 auto;text-align:center;}
+  .callout strong{font-family:"Shippori Mincho",serif;font-weight:600;color:var(--ink);
+    font-size:1.35rem;display:block;margin-bottom:1em;line-height:1.9;letter-spacing:.05em;}
+
+  /* two-column editorial */
+  .edi{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+  .edi.rev .txt{order:2;}
+  .edi .txt h2{font-family:"Shippori Mincho",serif;font-weight:600;color:var(--ink);
+    font-size:clamp(1.5rem,3.2vw,2.05rem);line-height:1.85;letter-spacing:.06em;margin-bottom:1em;}
+  .edi .txt p{margin:1.2em 0;}
+  .edi .txt .pull{font-family:"Shippori Mincho",serif;color:var(--ink);font-size:1.15rem;
+    line-height:1.9;border-left:2px solid var(--accent);padding-left:20px;margin:1.6em 0;letter-spacing:.04em;}
+  .edi .fig img{width:100%;object-fit:cover;}
+  .owner-cap{margin-top:18px;}
+  .owner-cap .nm{font-family:"Shippori Mincho",serif;font-weight:600;color:var(--ink);font-size:1.2rem;}
+  .owner-cap .rl{color:var(--gray);font-size:.85rem;letter-spacing:.06em;}
+  @media(max-width:860px){.edi{grid-template-columns:1fr;gap:38px;}.edi.rev .txt{order:0;}}
+
+  /* band */
+  .band{background:var(--ink);color:#f4efe6;text-align:center;}
+  .band h3{font-family:"Shippori Mincho",serif;font-weight:500;font-size:1.5rem;line-height:1.9;letter-spacing:.06em;margin-bottom:.6em;}
+  .band p{color:#bcb4a6;font-size:.92rem;margin-bottom:2.2em;letter-spacing:.06em;}
+  .band .cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+
+  /* villa features */
+  .feat{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);margin:56px 0;}
+  .feat .card{padding:38px 26px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);}
+  .feat .card:nth-child(4){border-right:none;}
+  .feat .tag{font-family:"Cormorant Garamond",serif;font-size:1rem;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--accent);display:block;margin-bottom:1.2em;}
+  .feat h4{font-family:"Shippori Mincho",serif;font-weight:600;color:var(--ink);font-size:1.05rem;margin-bottom:.6em;letter-spacing:.04em;}
+  .feat p{font-size:.9rem;line-height:1.95;}
+  @media(max-width:860px){.feat{grid-template-columns:1fr 1fr;}.feat .card:nth-child(2){border-right:none;}}
+  @media(max-width:520px){.feat{grid-template-columns:1fr;}.feat .card{border-right:none;}}
+  .quote{max-width:820px;margin:0 auto 56px;text-align:center;}
+  .quote p{font-family:"Shippori Mincho",serif;font-weight:500;color:var(--ink);font-size:1.2rem;line-height:2.1;letter-spacing:.05em;}
+  .quote cite{display:block;font-style:normal;color:var(--gray);margin-top:1.4em;font-size:.9rem;letter-spacing:.1em;}
+  .villa-imgs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:56px;}
+  .villa-imgs img{width:100%;height:100%;object-fit:cover;}
+  .villa-gal{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  .villa-gal img{height:210px;width:100%;object-fit:cover;}
+  @media(max-width:720px){.villa-imgs{grid-template-columns:1fr;}.villa-gal{grid-template-columns:1fr 1fr;}.villa-gal img{height:170px;}}
+
+  /* voices */
+  .voices{background:var(--bg-2);}
+  .voice-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+  .voice{background:var(--bg);padding:44px 40px;border:1px solid var(--line);}
+  .voice .badge{font-family:"Cormorant Garamond",serif;font-size:.95rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:1.4em;}
+  .voice p{color:var(--ink);font-family:"Shippori Mincho",serif;font-weight:400;font-size:1.02rem;line-height:2.1;letter-spacing:.04em;}
+  .voice .who{margin-top:1.6em;color:var(--gray);font-size:.85rem;letter-spacing:.1em;}
+  @media(max-width:720px){.voice-grid{grid-template-columns:1fr;}.voice{padding:36px 30px;}}
+  .note{color:var(--gray);font-size:.8rem;margin-top:22px;text-align:center;letter-spacing:.05em;}
+
+  /* menu */
+  .hero-menu{border:1px solid var(--ink);padding:48px;display:flex;justify-content:space-between;
+    align-items:center;gap:30px;flex-wrap:wrap;margin-bottom:20px;position:relative;}
+  .hero-menu .pop{position:absolute;top:-.85em;left:44px;background:var(--bg);padding:0 1em;
+    font-family:"Cormorant Garamond",serif;font-size:1rem;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);}
+  .hero-menu h4{font-family:"Shippori Mincho",serif;font-weight:600;color:var(--ink);font-size:1.2rem;line-height:1.8;margin-bottom:.6em;letter-spacing:.04em;}
+  .hero-menu p{color:var(--body);font-size:.9rem;max-width:40ch;}
+  .hero-menu .price{font-family:"Cormorant Garamond",serif;font-size:2.6rem;color:var(--ink);white-space:nowrap;letter-spacing:.04em;}
+  .price-list{border-top:1px solid var(--line);}
+  .prow{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:24px 6px;border-bottom:1px solid var(--line);}
+  .prow span{color:var(--ink);font-size:1rem;letter-spacing:.03em;}
+  .prow b{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:1.35rem;color:var(--ink);white-space:nowrap;letter-spacing:.04em;}
+
+  /* flow */
+  .steps{max-width:820px;margin:0 auto;border-top:1px solid var(--line);}
+  .step{display:flex;gap:34px;align-items:baseline;padding:34px 6px;border-bottom:1px solid var(--line);}
+  .step .no{font-family:"Cormorant Garamond",serif;font-size:1.8rem;color:var(--accent);min-width:1.6em;letter-spacing:.02em;}
+  .step h4{font-family:"Shippori Mincho",serif;font-weight:600;color:var(--ink);font-size:1.1rem;margin-bottom:.35em;letter-spacing:.04em;}
+  .step p{font-size:.94rem;}
+
+  /* faq */
+  .faq-wrap{max-width:860px;margin:0 auto;}
+  details{border-bottom:1px solid var(--line);}
+  summary{list-style:none;cursor:pointer;padding:30px 6px;display:flex;justify-content:space-between;align-items:center;gap:20px;}
+  summary::-webkit-details-marker{display:none;}
+  summary .q{font-family:"Shippori Mincho",serif;color:var(--ink);font-size:1.05rem;letter-spacing:.04em;display:flex;gap:16px;align-items:baseline;}
+  summary .q::before{content:"Q";font-family:"Cormorant Garamond",serif;font-size:1.2rem;color:var(--accent);}
+  summary .ico{color:var(--gray);font-size:1.3rem;font-weight:300;transition:transform .3s;line-height:1;}
+  details[open] summary .ico{transform:rotate(45deg);color:var(--accent);}
+  details .ans{padding:0 6px 32px 40px;color:var(--body);}
+
+  /* info */
+  .info{background:var(--bg-2);}
+  .info-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:stretch;}
+  .info-table .r{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--line);}
+  .info-table .r:first-child{border-top:1px solid var(--line);}
+  .info-table .k{font-family:"Cormorant Garamond",serif;font-size:.95rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);}
+  .info-table .v{color:var(--ink);}
+  .info-table .v b{font-family:"Shippori Mincho",serif;font-weight:600;font-size:1.05rem;}
+  .info-map iframe{width:100%;height:100%;min-height:360px;border:1px solid var(--line);display:block;filter:grayscale(1) contrast(.95);}
+  @media(max-width:860px){.info-grid{grid-template-columns:1fr;gap:30px;}}
+
+  /* final */
+  .final{background:var(--ink);color:#f4efe6;text-align:center;}
+  .final h2{font-family:"Shippori Mincho",serif;font-weight:500;font-size:clamp(1.6rem,4.4vw,2.4rem);line-height:1.9;letter-spacing:.07em;}
+  .final p{color:#bcb4a6;margin:1.6em 0 .4em;letter-spacing:.06em;}
+  .final .telnum{font-family:"Cormorant Garamond",serif;font-size:1.9rem;letter-spacing:.1em;margin:.5em 0 1.6em;}
+  .final .cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+
+  footer{background:#2c2823;color:#a49b8d;padding:64px 0 130px;text-align:center;}
+  footer .logo{color:#f4efe6;margin-bottom:1em;display:inline-block;}
+  footer p{font-size:.82rem;line-height:2;letter-spacing:.05em;}
+  footer a{color:#cfc6b7;}
+
+  .mobcta{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:0;
+    background:rgba(250,248,243,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line);}
+  .mobcta a{flex:1;text-align:center;padding:16px 8px;font-size:.85rem;letter-spacing:.1em;color:var(--ink);}
+  .mobcta a.p{background:var(--ink);color:#fbf9f4;}
+  @media(max-width:760px){.mobcta{display:flex;}}
+
+  .rv{opacity:0;transform:translateY(22px);transition:opacity 1s ease,transform 1s ease;}
+  .rv.in{opacity:1;transform:none;}
+  @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="logo">COMMON</div>
+    <div class="hbtns">
+      <a class="tel" href="tel:0975297430">097-529-7430</a>
+      <a class="btn line" href="https://beauty.hotpepper.jp/slnH000275673/" target="_blank" rel="noopener">RESERVE</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="ey">Organic Hair Salon — Oita</span>
+      <h1 class="min"><span class="num">29年</span>、髪を見てきた。<br>だから、使う薬剤を選ぶ。</h1>
+      <p class="lead">イタリア発オーガニックカラー「ヴィラロドラ」使用。<br>大分市｜白髪染め・敏感肌カラー・頭皮ケア。</p>
+      <div class="checks">
+        <span class="chk">敏感肌・アレルギーの方</span>
+        <span class="chk">白髪染めOK</span>
+        <span class="chk">妊娠中の方も相談可</span>
+      </div>
+      <div class="cta">
+        <a class="btn fill" href="https://beauty.hotpepper.jp/slnH000275673/" target="_blank" rel="noopener">ホットペッパーで予約</a>
+        <a class="btn line" href="tel:0975297430">電話で予約</a>
+      </div>
+      <div class="telnum">097-529-7430<small>お電話でもお気軽にどうぞ</small></div>
+    </div>
+    <div class="hero-img">
+      <img src="m4.jpg" alt="COMMON hair design スタイル" />
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <span class="ey mid">Style Gallery</span>
+  <div class="scroller">
+    <figure><img src="m1.jpg" alt="ロングストレート" loading="lazy"><figcaption>Long Straight</figcaption></figure>
+    <figure><img src="m2.jpg" alt="ウェットショートボブ" loading="lazy"><figcaption>Short Bob</figcaption></figure>
+    <figure><img src="m3.jpg" alt="ミディアムレイヤー" loading="lazy"><figcaption>Medium Layer</figcaption></figure>
+    <figure><img src="m4.jpg" alt="ロングウェーブ" loading="lazy"><figcaption>Long Wave</figcaption></figure>
+    <figure><img src="m5.jpg" alt="ふんわりロング" loading="lazy"><figcaption>Long</figcaption></figure>
+    <figure><img src="m6.jpg" alt="レッドショートボブ" loading="lazy"><figcaption>Short Bob</figcaption></figure>
+  </div>
+</section>
+
+<!-- CONCERNS -->
+<section class="sec concerns">
+  <div class="wrap rv">
+    <span class="ey mid">Concerns</span>
+    <h2 class="h-sec mid">こんなお悩み、ありませんか？</h2>
+    <div class="worry-list">
+      <div class="worry"><span class="n lat">01</span><div>カラーのたびに頭皮がしみる、ピリピリする</div></div>
+      <div class="worry"><span class="n lat">02</span><div>染めるたびに髪がパサついてきた気がする</div></div>
+      <div class="worry"><span class="n lat">03</span><div>白髪が気になるけど、強い薬剤は使いたくない</div></div>
+      <div class="worry"><span class="n lat">04</span><div>妊娠中・授乳中でも安心してカラーしたい</div></div>
+      <div class="worry"><span class="n lat">05</span><div>長く安心して通える美容室が見つからない</div></div>
+    </div>
+    <div class="callout">
+      <strong class="min">COMMONは、そのための美容室です。</strong>
+      <p>頭皮の皮脂を「保護膜」として活かしながら染める技術と、イタリア産オーガニック薬剤「ヴィラロドラ」を組み合わせ、カラーを“我慢するもの”ではなく“整える時間”に変えます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="sec">
+  <div class="wrap rv">
+    <div class="edi rev">
+      <div class="txt">
+        <span class="ey">Our Story</span>
+        <h2 class="min">オーガニックに<br>こだわり始めた理由</h2>
+        <p>きっかけは、息子のアトピーでした。生後1ヶ月から乳児湿疹がひどく、朝起きると顔を掻いて血まみれになっていた。その経験から、「身体に使うものは自然由来でなければ」という確信が生まれました。</p>
+        <p>美容師として29年、カラーのたびに「手触りが変わった」「艶がなくなってきた」という声を聞くたびに、心が痛みました。</p>
+        <p class="pull min">「美しく染めること」と同じくらい、「髪を傷めないこと」を大事にしたい。</p>
+        <p>COMMONでは、カラー前にシャンプーをしません。頭皮の皮脂を保護膜として残した状態で施術します。これだけで刺激が大きく変わります。さらに「ヴィラロドラ」を使うことで、薬剤側からも頭皮への負荷を最小化しています。</p>
+      </div>
+      <div class="fig">
+        <img src="staff.jpg" alt="オーナー山村" loading="lazy">
+        <div class="owner-cap">
+          <div class="nm min">山村 剛司</div>
+          <div class="rl">COMMON hair design オーナー ／ 美容師歴 29年・大分市在住</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BAND CTA -->
+<section class="sec band">
+  <div class="wrap rv">
+    <h3 class="min">初めての方へ、まずはご相談ください</h3>
+    <p>カウンセリングにて髪質・頭皮の状態を確認してからご提案します</p>
+    <div class="cta">
+      <a class="btn fill" href="https://beauty.hotpepper.jp/slnH000275673/" target="_blank" rel="noopener">ホットペッパーで予約</a>
+      <a class="btn ghost" href="tel:0975297430">📞 097-529-7430</a>
+    </div>
+  </div>
+</section>
+
+<!-- VILLA -->
+<section class="sec">
+  <div class="wrap rv">
+    <span class="ey mid">Villa Lodola / Kemon Italy</span>
+    <h2 class="h-sec mid">なぜヴィラロドラを使うのか</h2>
+    <div class="villa-imgs">
+      <img src="p1.jpg" alt="ヴィラロドラ プロダクトライン" loading="lazy">
+      <img src="p2.jpg" alt="ヴィラロドラ カラー剤 PALETTE" loading="lazy">
+    </div>
+    <div class="feat">
+      <div class="card"><span class="tag">Origin</span><h4 class="min">イタリアの有機農場から</h4><p>ウンブリア州の有機栽培農場で育てた植物から作られる、プロ専用オーガニックブランド。</p></div>
+      <div class="card"><span class="tag">Certified</span><h4 class="min">EU最高水準の有機認証</h4><p>全製品がEU最高水準の有機認証機関「ICEA（イチェア）」の認証を100%取得。</p></div>
+      <div class="card"><span class="tag">Formula</span><h4 class="min">92%以上が自然由来</h4><p>カラー剤の92%以上が自然由来成分。7種のアロマオイルから施術中の香りを選べる。</p></div>
+      <div class="card"><span class="tag">Feeling</span><h4 class="min">ツンとした刺激臭がない</h4><p>施術中の空間まで穏やかになる、初めて感じる感覚。</p></div>
+    </div>
+    <div class="quote">
+      <p class="min">初めて使ったとき、カラー中の空間が柔らかくなるのを感じました。仕上がりは、ただの発色ではなく、髪が内側から潤っているような自然なツヤ。お客様自身も『この手触り、何ですか？』と驚かれるほどでした。</p>
+      <cite>— オーナー 山村</cite>
+    </div>
+    <div class="villa-gal">
+      <img src="p3.jpg" alt="ヴィラロドラ プロダクト" loading="lazy">
+      <img src="p4.jpg" alt="カラー剤とリフィル" loading="lazy">
+      <img src="p5.jpg" alt="カラー剤とアロマ" loading="lazy">
+      <img src="p6.jpg" alt="サロンのプロダクト" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- VOICES -->
+<section class="sec voices">
+  <div class="wrap rv">
+    <span class="ey mid">Client Voices</span>
+    <h2 class="h-sec mid">来店されたお客様の声</h2>
+    <div class="voice-grid">
+      <div class="voice">
+        <span class="badge">敏感肌カラー</span>
+        <p>いつもカラー後に頭皮がピリピリしてしまうのが悩みでした。でも、オーガニックカラーは全く刺激を感じず、仕上がりもナチュラルで感動しました。</p>
+        <div class="who">H.K さん</div>
+      </div>
+      <div class="voice">
+        <span class="badge">ツヤ髪カラー</span>
+        <p>普通のカラーリングだと毛先がパサついてしまうのが気になっていました。オーガニックカラーを試してから明らかに髪の状態が良くなりました。</p>
+        <div class="who">T.Y さん</div>
+      </div>
+      <div class="voice">
+        <span class="badge">アロマカラー</span>
+        <p>カラー剤特有のツンとした匂いが苦手でしたが、オーガニックカラーはとても穏やかな香りでリラックスできました。</p>
+        <div class="who">S.K さん</div>
+      </div>
+      <div class="voice">
+        <span class="badge">白髪染め</span>
+        <p>オーガニックカラーの発色がとても自然で、髪の質感に馴染む感じが良かったです。人工的な仕上がりが苦手な私にピッタリです。</p>
+        <div class="who">G.F さん</div>
+      </div>
+    </div>
+    <p class="note">※ お客様個人の感想です。仕上がりや感じ方には個人差があります。</p>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="sec">
+  <div class="wrap rv">
+    <span class="ey mid">Menu &amp; Price</span>
+    <h2 class="h-sec mid">メニュー</h2>
+    <div class="hero-menu">
+      <span class="pop">Popular</span>
+      <div>
+        <h4 class="min">カット ＋ ヴィラロドラオーガニックカラー ＋ 艶トリートメント</h4>
+        <p>髪と頭皮に優しいイタリア産オーガニックカラー。自然なツヤと手触りが叶う大人の定番メニュー。</p>
+      </div>
+      <div class="price">¥10,000</div>
+    </div>
+    <div class="price-list">
+      <div class="prow"><span>デザインカット</span><b>¥4,950</b></div>
+      <div class="prow"><span>オーガニックカラー（リタッチ）</span><b>¥7,000</b></div>
+      <div class="prow"><span>オーガニックカラー（全体）</span><b>¥8,800</b></div>
+      <div class="prow"><span>白髪ぼかし・透明感グレーヘア</span><b>¥14,500</b></div>
+      <div class="prow"><span>オーガニックヘッドスパ ＋ TR（平日限定）</span><b>¥6,000</b></div>
+      <div class="prow"><span>髪質改善トリートメント ＋ オーガニックカラー</span><b>¥10,000</b></div>
+      <div class="prow"><span>カット ＋ コスメパーマ ＋ オーガニックTR</span><b>¥10,000</b></div>
+    </div>
+    <p class="note">※ 表示価格はすべて税込です。詳細はカウンセリング時にご確認ください。</p>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section class="sec concerns">
+  <div class="wrap rv">
+    <span class="ey mid">Flow of Treatment</span>
+    <h2 class="h-sec mid">施術の流れ</h2>
+    <div class="steps">
+      <div class="step"><span class="no lat">01</span><div><h4 class="min">カウンセリング</h4><p>髪質・頭皮の状態・希望の色味を確認。色見本を使いながらイメージを共有します。</p></div></div>
+      <div class="step"><span class="no lat">02</span><div><h4 class="min">プレケア（シャンプーなし）</h4><p>頭皮の皮脂を保護膜として残した状態で施術。専用オイルで刺激をさらに軽減します。</p></div></div>
+      <div class="step"><span class="no lat">03</span><div><h4 class="min">カラーの調合・塗布</h4><p>ヴィラロドラは無香料のため、7種のアロマオイルからお好きな香りを選べます。</p></div></div>
+      <div class="step"><span class="no lat">04</span><div><h4 class="min">放置・ドリンクサービス</h4><p>コーヒー・紅茶・緑茶・ルイボスティー・ハーブティーからお選びいただけます。</p></div></div>
+      <div class="step"><span class="no lat">05</span><div><h4 class="min">シャンプー・トリートメント・スタイリング</h4><p>ヴィラロドラ専用シャンプー＆トリートメントで仕上げ。ホームケアのアドバイスもお伝えします。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec">
+  <div class="wrap rv">
+    <span class="ey mid">FAQ</span>
+    <h2 class="h-sec mid">よくある質問</h2>
+    <div class="faq-wrap">
+      <details><summary><span class="q">白髪はしっかり染まりますか？</span><span class="ico">+</span></summary><div class="ans">はい。自然な仕上がりを目指しながら、しっかりと色を入れることが可能です。</div></details>
+      <details><summary><span class="q">敏感肌・アレルギー体質でも大丈夫ですか？</span><span class="ico">+</span></summary><div class="ans">刺激を最小化した薬剤を使用しています。ご心配な場合は事前にパッチテストを行います。</div></details>
+      <details><summary><span class="q">妊娠中でもカラーできますか？</span><span class="ico">+</span></summary><div class="ans">低刺激な成分を使用しています。担当医にご相談の上、カウンセリングでお聞かせください。</div></details>
+      <details><summary><span class="q">色落ちは通常のカラーと変わりますか？</span><span class="ico">+</span></summary><div class="ans">専用のオーガニックシャンプーを使うことで色持ちを改善できます。大きな差を感じない方がほとんどです。</div></details>
+      <details><summary><span class="q">駐車場はありますか？</span><span class="ico">+</span></summary><div class="ans">店舗近隣に5台分の駐車場があります。わからない場合はお電話いただければご案内します。</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- INFO -->
+<section class="sec info">
+  <div class="wrap rv">
+    <span class="ey mid">Salon Information</span>
+    <h2 class="h-sec mid">サロン情報</h2>
+    <div class="info-grid">
+      <div class="info-table">
+        <div class="r"><div class="k">Salon</div><div class="v"><b class="min">COMMON hair design</b></div></div>
+        <div class="r"><div class="k">Address</div><div class="v">大分県大分市長浜町２−１３−５１<br>津田ビル2階</div></div>
+        <div class="r"><div class="k">Tel</div><div class="v"><b class="min"><a href="tel:0975297430">097-529-7430</a></b></div></div>
+        <div class="r"><div class="k">Parking</div><div class="v">近隣5台分あり（不明な場合はお電話を）</div></div>
+      </div>
+      <div class="info-map">
+        <iframe src="https://www.google.com/maps?q=%E5%A4%A7%E5%88%86%E7%9C%8C%E5%A4%A7%E5%88%86%E5%B8%82%E9%95%B7%E6%B5%9C%E7%94%BA2-13-51+%E6%B4%A5%E7%94%B0%E3%83%93%E3%83%AB&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="COMMON hair design 地図"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="sec final">
+  <div class="wrap rv">
+    <span class="ey mid" style="color:#a49b8d;">Reservation</span>
+    <h2 class="min">大分市でオーガニックカラーなら、<br>COMMON hair design</h2>
+    <p>敏感肌・白髪染め・頭皮ケア、まずはご相談ください</p>
+    <div class="telnum">097-529-7430</div>
+    <div class="cta">
+      <a class="btn fill" href="https://beauty.hotpepper.jp/slnH000275673/" target="_blank" rel="noopener" style="background:#f4efe6;color:#3f3b34;">ホットペッパーで予約</a>
+      <a class="btn ghost" href="tel:0975297430">電話で予約</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">COMMON</div>
+    <p>大分県大分市長浜町２−１３−５１ 津田ビル2階<br>
+    TEL: <a href="tel:0975297430">097-529-7430</a> ／ info@ccommon-hairdesign.com<br>
+    © 2026 合同会社コモンセンス</p>
+  </div>
+</footer>
+
+<div class="mobcta">
+  <a href="tel:0975297430">📞 電話</a>
+  <a class="p" href="https://beauty.hotpepper.jp/slnH000275673/" target="_blank" rel="noopener">予約する</a>
+</div>
+
+<script>
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.1});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
